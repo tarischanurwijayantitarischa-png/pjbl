@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+.bg-krafta-blue { background-color: #26547c; }
+.text-krafta-blue { color: #26547c; }
+
+/* Status Badges */
+.badge-proses { background-color: #e0f2fe; color: #0284c7; }
+.badge-selesai { background-color: #dcfce7; color: #16a34a; }
+.badge-pending { background-color: #fef3c7; color: #d97706; }
+.badge-pelanggan { background-color: #e0f2fe; color: #0284c7; }
+.badge-editor { background-color: #fef3c7; color: #d97706; }
+.badge-admin { background-color: #f3e8ff; color: #7e22ce; }
+.badge-low { background-color: #fee2e2; color: #dc2626; }
